@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101113">
+  <title>Privacy Policy | Nexus Bot</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101113;
+      --surface: #191b1f;
+      --line: #30333a;
+      --text: #f2f3f5;
+      --muted: #a9aeb8;
+      --soft: #d1d4da;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+    .topbar { border-bottom: 1px solid var(--line); }
+    .topbar-inner, .page { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .topbar-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 800; letter-spacing: -.04em; }
+    .mark { width: 37px; height: 37px; display: grid; place-items: center; border: 1px solid #383b42; border-radius: 11px; background: #202227; }
+    .mark svg { width: 25px; height: 25px; }
+    .legal { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .hero { padding: 64px 0 42px; border-bottom: 1px solid var(--line); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--soft); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #e6e8ed; box-shadow: 0 0 0 4px #25272c; }
+    h1 { margin: 16px 0 12px; font-size: clamp(38px, 6vw, 72px); line-height: 1.08; letter-spacing: -.055em; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--muted); font-size: 14px; }
+    .layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 42px; align-items: start; padding: 36px 0 56px; }
+    .sidebar { position: sticky; top: 24px; }
+    .nav-title { margin: 0 0 13px; color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    nav { display: grid; gap: 5px; }
+    nav a { display: flex; align-items: center; gap: 11px; padding: 10px 12px; border: 1px solid transparent; border-radius: 9px; color: var(--soft); text-decoration: none; font-size: 14px; font-weight: 600; }
+    nav a:hover { background: var(--surface); border-color: var(--line); color: var(--text); }
+    nav a span { color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+    .intro { margin: 0 0 20px; color: var(--soft); font-size: 17px; }
+    .policy-section { margin-bottom: 14px; padding: 25px 28px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); scroll-margin-top: 20px; }
+    .section-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .number { display: grid; place-items: center; flex: 0 0 34px; height: 34px; border: 1px solid #3b3e45; border-radius: 9px; background: #22252a; color: var(--soft); font-size: 12px; font-weight: 700; }
+    h2 { margin: 0; font-size: clamp(19px, 2.4vw, 24px); line-height: 1.3; letter-spacing: -.025em; }
+    p, li { color: var(--soft); }
+    .policy-section p { margin: 0; }
+    ul { margin: 0; padding-left: 21px; }
+    li { padding-left: 3px; margin: 0 0 12px; }
+    li:last-child { margin-bottom: 0; }
+    li::marker { color: #8e949f; }
+    strong { color: var(--text); }
+    footer { border-top: 1px solid var(--line); padding: 22px 0 30px; color: var(--muted); font-size: 13px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    @media (max-width: 760px) {
+      .topbar-inner, .page { width: min(100% - 32px, 1120px); }
+      .hero { padding: 40px 0 28px; }
+      .layout { grid-template-columns: 1fr; gap: 24px; padding-top: 24px; }
+      .sidebar { position: static; }
+      nav { display: flex; flex-wrap: wrap; gap: 6px; }
+      nav a { border-color: var(--line); padding: 6px 10px; font-size: 13px; }
+      nav a span { display: none; }
+      .policy-section { padding: 19px; }
+      .topbar-inner { min-height: 64px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="currentColor"><path fill-rule="evenodd" d="M5 14 50 3 95 14V65L41 96V69H5ZM20 26V54H56V71L80 57V26L50 19Z"/></svg>
+        </span>
+        NEXUS BOT
+      </div>
+      <span class="legal">Legal information</span>
+    </div>
+  </header>
+  <main class="page">
+    <div class="hero">
+      <div class="eyebrow"><span class="dot"></span> Privacy</div>
+      <h1>Privacy Policy</h1>
+      <div class="meta"><span>Last updated · December 2026</span><span>Scope · Nexus Bot and Nexus Application</span></div>
+    </div>
+    <div class="layout">
+      <aside class="sidebar">
+        <p class="nav-title">On this page</p>
+        <nav aria-label="Policy sections">
+          <a href="#data"><span>01</span>Data types</a>
+          <a href="#purpose"><span>02</span>Purpose</a>
+          <a href="#retention"><span>03</span>Retention and deletion</a>
+          <a href="#security"><span>04</span>Security</a>
+          <a href="#contact"><span>05</span>Contact</a>
+        </nav>
+      </aside>
+      <article>
+        <p class="intro">This Privacy Policy explains how <strong>Nexus Bot</strong> and its related community tools process, store, and protect user data.</p>
+        <section class="policy-section" id="data">
+          <div class="section-heading"><span class="number" aria-hidden="true">01</span><h2>Information Collected and Processed</h2></div>
+          <ul>
+            <li><strong>User and Community Information:</strong> User IDs, usernames, and relevant channel and server information are processed for moderation warnings, support tickets, quizzes, and the XP leveling system.</li>
+            <li><strong>Moderation and Logs:</strong> Profanity and link blocking, message edits and deletions, member joins and leaves, and voice channel activity are recorded in log channels designated by server administrators.</li>
+            <li><strong>Support Ticket Transcripts:</strong> Messages and activity records from support channels are transferred to the relevant support log channel when a ticket is closed.</li>
+            <li><strong>Local Configuration Data:</strong> Channel settings, allowed domains, and XP points are stored in configuration files in the environment where the bot runs.</li>
+          </ul>
+        </section>
+        <section class="policy-section" id="purpose">
+          <div class="section-heading"><span class="number" aria-hidden="true">02</span><h2>How Data Is Used</h2></div>
+          <p>Processed information is used only to maintain community safety, prevent spam, profanity, and unauthorized links, manage support tickets, and run XP and quiz features. Data is not sold to third parties or shared for advertising purposes.</p>
+        </section>
+        <section class="policy-section" id="retention">
+          <div class="section-heading"><span class="number" aria-hidden="true">03</span><h2>Retention and Deletion</h2></div>
+          <p>Logs and ticket transcripts remain in the log channels configured by server administrators. Server owners and administrators can clear log channels or local data files at any time, or remove the bot from the server.</p>
+        </section>
+        <section class="policy-section" id="security">
+          <div class="section-heading"><span class="number" aria-hidden="true">04</span><h2>Security</h2></div>
+          <p>To prevent unauthorized access, access tokens and configuration files are not shared in public source code repositories, and access is restricted to authorized users.</p>
+        </section>
+        <section class="policy-section" id="contact">
+          <div class="section-heading"><span class="number" aria-hidden="true">05</span><h2>Contact</h2></div>
+          <p>For questions about this Privacy Policy or data requests, contact the administrators through the official <strong>Nexus Bot</strong> community channels.</p>
+        </section>
+      </article>
+    </div>
+    <footer><div class="footer-inner"><span>&copy; 2026 Nexus Bot. All rights reserved.</span><span>Privacy Policy</span></div></footer>
+  </main>
+</body>
+</html>
